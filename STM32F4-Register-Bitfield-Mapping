@@ -1,0 +1,96 @@
+/*
+ * bit_field.h
+ *
+ *  Created on: Aug 28, 2026
+ *      Author: oruck
+ */
+
+
+
+#ifndef BIT_FIELD_H_
+#define BIT_FIELD_H_
+#include <stdint.h>
+
+
+typedef struct RCC_AHB1ENR_t  {
+
+	 uint32_t GPIOAEN       : 1;   // bit 0
+	    uint32_t GPIOBEN       : 1;   // bit 1
+	    uint32_t GPIOCEN       : 1;   // bit 2
+	    uint32_t GPIODEN       : 1;   // bit 3
+	    uint32_t GPIOEEN       : 1;   // bit 4
+	    uint32_t GPIOFEN       : 1;   // bit 5
+	    uint32_t GPIOGEN       : 1;   // bit 6
+	    uint32_t GPIOHEN       : 1;   // bit 7
+	    uint32_t GPIOIEN       : 1;   // bit 8
+
+	    uint32_t reserved_1    : 3;   // bits 9-11
+
+	    uint32_t CRCEN         : 1;   // bit 12
+
+	    uint32_t reserved_2    : 5;   // bits 13-17
+
+	    uint32_t BKPSRAMEN     : 1;   // bit 18
+	    uint32_t reserved_3    : 1;   // bit 19
+	    uint32_t CCMDATARAMEN  : 1;   // bit 20
+	    uint32_t DMA1EN        : 1;   // bit 21
+	    uint32_t DMA2EN        : 1;   // bit 22
+
+	    uint32_t reserved_4    : 2;   // bits 23-24
+
+	    uint32_t ETHMACEN      : 1;   // bit 25
+	    uint32_t ETHMACTXEN    : 1;   // bit 26
+	    uint32_t ETHMACRXEN    : 1;   // bit 27
+	    uint32_t ETHMACPTPEN   : 1;   // bit 28
+	    uint32_t OTGHSEN       : 1;   // bit 29
+	    uint32_t OTGHSULPIEN   : 1;   // bit 30
+
+	    uint32_t reserved_5    : 1;   // bit 31
+} RCC_AHB1ENR_t ;
+
+
+
+typedef struct GPIO_MODER_t
+{
+    uint32_t PIN0  : 2;   // bits 1:0
+    uint32_t PIN1  : 2;   // bits 3:2
+    uint32_t PIN2  : 2;   // bits 5:4
+    uint32_t PIN3  : 2;   // bits 7:6
+    uint32_t PIN4  : 2;   // bits 9:8
+    uint32_t PIN5  : 2;   // bits 11:10
+    uint32_t PIN6  : 2;   // bits 13:12
+    uint32_t PIN7  : 2;   // bits 15:14
+    uint32_t PIN8  : 2;   // bits 17:16
+    uint32_t PIN9  : 2;   // bits 19:18
+    uint32_t PIN10 : 2;   // bits 21:20
+    uint32_t PIN11 : 2;   // bits 23:22
+    uint32_t PIN12 : 2;   // bits 25:24
+    uint32_t PIN13 : 2;   // bits 27:26
+    uint32_t PIN14 : 2;   // bits 29:28
+    uint32_t PIN15 : 2;   // bits 31:30
+
+} GPIO_MODER_t;
+
+
+typedef struct GPIO_ODR_t
+{
+    uint32_t ODR0  : 1;   // bit 0
+    uint32_t ODR1  : 1;   // bit 1
+    uint32_t ODR2  : 1;   // bit 2
+    uint32_t ODR3  : 1;   // bit 3
+    uint32_t ODR4  : 1;   // bit 4
+    uint32_t ODR5  : 1;   // bit 5
+    uint32_t ODR6  : 1;   // bit 6
+    uint32_t ODR7  : 1;   // bit 7
+    uint32_t ODR8  : 1;   // bit 8
+    uint32_t ODR9  : 1;   // bit 9
+    uint32_t ODR10 : 1;   // bit 10
+    uint32_t ODR11 : 1;   // bit 11
+    uint32_t ODR12 : 1;   // bit 12
+    uint32_t ODR13 : 1;   // bit 13
+    uint32_t ODR14 : 1;   // bit 14
+    uint32_t ODR15 : 1;   // bit 15
+
+    uint32_t reserved : 16; // bits 16–31
+
+} GPIO_ODR_t;

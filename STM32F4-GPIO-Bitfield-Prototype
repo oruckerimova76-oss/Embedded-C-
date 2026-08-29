@@ -1,0 +1,72 @@
+/*
+ * bit_field.h
+ *
+ *  Created on: Aug 28, 2026
+ *      Author: oruck
+ */
+
+#ifndef BIT_FIELD_H_
+#define BIT_FIELD_H_
+
+
+
+typedef struct RCC_t {
+	uint32_t GPIOA : 1; // bit 0
+	uint32_t GPIOB : 1; // bit 1
+	uint32_t GPIOC : 1; // bit 2
+	uint32_t GPIOD : 1 ; // bit 3
+	uint32_t GPIOE : 1; // bit 4
+	uint32_t GPIOF : 1 ; // bit 5
+
+
+} RCC_t;
+
+typedef struct MODER_t {
+
+
+
+	uint32_t PIN0 : 2;
+	uint32_t PIN1 : 2;
+	uint32_t PIN2 : 2;
+	uint32_t PIN3 : 2;
+	uint32_t PIN4 : 2;
+	uint32_t PIN5 : 2;
+	uint32_t PIN6 : 2;
+	uint32_t PIN7 : 2;
+	uint32_t PIN8 : 2;
+	uint32_t PIN9 : 2;
+	uint32_t PIN10 : 2;
+	uint32_t PIN11 : 2;
+	uint32_t PIN12 : 2;
+	uint32_t PIN13 : 2;
+	uint32_t PIN14 : 2;
+	uint32_t PIN15 : 2;
+
+
+} MODER_t ;
+
+typedef struct ODR_t  {
+
+
+
+uint32_t BIT0 : 1;
+uint32_t BIT1 : 1;
+uint32_t BIT2 : 1;
+uint32_t BIT3 : 1;
+uint32_t BIT4 : 1;
+uint32_t BIT5 : 1;
+uint32_t BIT6 :1;
+uint32_t BIT7 : 1;
+uint32_t BIT8 : 1;
+uint32_t BIT9 : 1;
+uint32_t BIT10 : 1;
+uint32_t BIT11 : 1;
+uint32_t BIT12 : 1;
+uint32_t BIT13 : 1;
+uint32_t BIT14 : 1;
+uint32_t BIT15  : 1;
+
+} ODR_t ;
+
+
+#endif /* BIT_FIELD_H_ */
